@@ -1,0 +1,773 @@
+/* Estilos generales */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #f4f7f9;
+    color: #2c3e50;
+    line-height: 1.6;
+}
+
+/* Encabezado y Menú */
+header {
+    background-color: #2b5876;
+    color: white;
+    padding: 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+}
+
+.logo h1 {
+    font-size: 24px;
+}
+
+.logo p {
+    font-size: 13px;
+    color: #d0e1f9;
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    margin-top: 10px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    padding: 6px 10px;
+    border-radius: 4px;
+    font-size: 15px;
+}
+
+nav a:hover {
+    background-color: #1e3f56;
+}
+
+/* Botón para cambio de tema */
+.boton-tema {
+    background-color: #e2e8f0;
+    color: #1e293b;
+    border: 1px solid #94a3b8;
+    padding: 5px 10px;
+    border-radius: 4px;
+    font-size: 13px;
+    cursor: pointer;
+}
+
+.boton-tema:hover {
+    background-color: #cbd5e1;
+}
+
+/* Contenedor principal y secciones */
+main {
+    max-width: 1000px;
+    margin: 20px auto;
+    padding: 0 15px;
+}
+
+.seccion {
+    background-color: #ffffff;
+    padding: 25px;
+    margin-bottom: 25px;
+    border: 1px solid #dce4ec;
+    border-radius: 6px;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.05);
+}
+
+.seccion h2 {
+    color: #2b5876;
+    border-bottom: 2px solid #e1e8ed;
+    padding-bottom: 8px;
+    margin-bottom: 15px;
+}
+
+/* Sección Nosotros (Flexbox) */
+.bloque-flex {
+    display: flex;
+    gap: 20px;
+    align-items: center;
+    flex-wrap: wrap;
+}
+
+.texto-info {
+    flex: 1;
+    min-width: 260px;
+}
+
+.texto-info h3 {
+    margin-top: 15px;
+    margin-bottom: 8px;
+    font-size: 16px;
+}
+
+.lista-servicios {
+    margin-left: 20px;
+}
+
+.imagen-info {
+    flex: 1;
+    min-width: 260px;
+}
+
+.imagen-info img {
+    width: 100%;
+    border-radius: 5px;
+    border: 1px solid #ccc;
+}
+
+/* Tarjetas de habitaciones */
+.contenedor-tarjetas {
+    display: flex;
+    gap: 18px;
+    margin-top: 15px;
+    flex-wrap: wrap;
+}
+
+.tarjeta {
+    background-color: #fafbfc;
+    border: 1px solid #d5dfe5;
+    border-radius: 6px;
+    flex: 1;
+    min-width: 250px;
+    display: flex;
+    flex-direction: column;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.04);
+}
+
+.tarjeta img {
+    width: 100%;
+    height: 170px;
+    object-fit: cover;
+    border-bottom: 1px solid #d5dfe5;
+}
+
+.tarjeta-contenido {
+    padding: 15px;
+    display: flex;
+    flex-direction: column;
+    flex-grow: 1;
+}
+
+.tarjeta-contenido h3 {
+    margin-bottom: 8px;
+    color: #2b5876;
+}
+
+.tarjeta-contenido p {
+    font-size: 14px;
+    margin-bottom: 15px;
+    flex-grow: 1;
+}
+
+/* Botones personalizados */
+.boton {
+    display: inline-block;
+    background-color: #3a7ca5;
+    color: white;
+    text-align: center;
+    text-decoration: none;
+    padding: 9px 15px;
+    border: none;
+    border-radius: 4px;
+    font-size: 14px;
+    cursor: pointer;
+}
+
+.boton:hover {
+    background-color: #285978;
+}
+
+/* Tabla de tarifas */
+.tabla-responsiva {
+    overflow-x: auto;
+    margin-top: 15px;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    text-align: left;
+}
+
+th, td {
+    padding: 10px 12px;
+    border: 1px solid #cbd5e0;
+}
+
+th {
+    background-color: #e6eff5;
+    color: #2b5876;
+}
+
+tr:nth-child(even) {
+    background-color: #f9fbfc;
+}
+
+/* Formulario */
+.formulario {
+    margin-top: 15px;
+    max-width: 600px;
+}
+
+.campo {
+    margin-bottom: 14px;
+    flex: 1;
+}
+
+.fila-campos {
+    display: flex;
+    gap: 15px;
+    flex-wrap: wrap;
+}
+
+label {
+    display: block;
+    margin-bottom: 5px;
+    font-weight: bold;
+    font-size: 14px;
+}
+
+input, select, textarea {
+    width: 100%;
+    padding: 8px;
+    border: 1px solid #b8c4ce;
+    border-radius: 4px;
+    font-family: inherit;
+    font-size: 14px;
+}
+
+input:focus, select:focus, textarea:focus {
+    outline: none;
+    border-color: #3a7ca5;
+}
+
+/* Estilos del contador de noches */
+.caja-contador {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    flex-wrap: wrap;
+}
+
+.boton-contador {
+    background-color: #e2e8f0;
+    color: #222;
+    border: 1px solid #a0aec0;
+    width: 32px;
+    height: 32px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    border-radius: 4px;
+}
+
+.boton-contador:hover {
+    background-color: #cbd5e1;
+}
+
+.numero-noches {
+    font-size: 16px;
+    font-weight: bold;
+    min-width: 24px;
+    text-align: center;
+}
+
+.total-estimado {
+    margin-left: 10px;
+    font-size: 14px;
+    color: #2b5876;
+}
+
+/* Mensajes de validación */
+.mensaje-validacion {
+    margin-top: 12px;
+    padding: 10px;
+    border-radius: 4px;
+    font-size: 14px;
+    display: none;
+}
+
+.mensaje-error {
+    display: block;
+    background-color: #fde8e8;
+    color: #9b1c1c;
+    border: 1px solid #f8b4b4;
+}
+
+.mensaje-exito {
+    display: block;
+    background-color: #def7ec;
+    color: #03543f;
+    border: 1px solid #84e1bc;
+}
+
+/* Pie de página */
+footer {
+    background-color: #2b5876;
+    color: white;
+    text-align: center;
+    padding: 15px;
+    font-size: 14px;
+    margin-top: 30px;
+}
+
+footer a {
+    color: #a8d0e6;
+}
+
+/* --- MODO OSCURO (Cambio de color) --- */
+body.modo-oscuro {
+    background-color: #1a202c;
+    color: #e2e8f0;
+}
+
+body.modo-oscuro .seccion,
+body.modo-oscuro .tarjeta {
+    background-color: #2d3748;
+    border-color: #4a5568;
+}
+
+body.modo-oscuro h2,
+body.modo-oscuro h3,
+body.modo-oscuro .total-estimado {
+    color: #90cdf4;
+}
+
+body.modo-oscuro th {
+    background-color: #1e293b;
+    color: #90cdf4;
+}
+
+body.modo-oscuro td,
+body.modo-oscuro th {
+    border-color: #4a5568;
+}
+
+body.modo-oscuro tr:nth-child(even) {
+    background-color: #263040;
+}
+
+body.modo-oscuro input,
+body.modo-oscuro select,
+body.modo-oscuro textarea {
+    background-color: #1a202c;
+    color: #f7fafc;
+    border-color: #4a5568;
+}
+
+/* =========================================================
+   SEGUNDA ETAPA: estilos de las funciones nuevas
+   ========================================================= */
+
+/* Botón de menú (solo se ve en celular) */
+.boton-menu {
+    display: none;
+    background-color: #1e3f56;
+    color: white;
+    border: 1px solid #a8d0e6;
+    padding: 6px 12px;
+    border-radius: 4px;
+    font-size: 15px;
+    cursor: pointer;
+}
+
+/* Barra de búsqueda y filtros */
+.barra-filtros {
+    display: flex;
+    gap: 10px;
+    flex-wrap: wrap;
+    margin: 15px 0;
+}
+
+.barra-filtros input {
+    flex: 2;
+    min-width: 220px;
+}
+
+.barra-filtros select {
+    flex: 1;
+    min-width: 160px;
+    width: auto;
+}
+
+.boton-secundario {
+    background-color: #fff5f5;
+    color: #c53030;
+    border: 1px solid #feb2b2;
+    padding: 8px 14px;
+    border-radius: 4px;
+    font-size: 14px;
+    cursor: pointer;
+}
+
+.boton-secundario:hover,
+.boton-secundario.activo {
+    background-color: #c53030;
+    color: white;
+}
+
+.boton-peligro {
+    background-color: #e53e3e;
+    color: white;
+    border: none;
+    padding: 8px 14px;
+    border-radius: 4px;
+    font-size: 14px;
+    cursor: pointer;
+}
+
+.boton-peligro:hover {
+    background-color: #c53030;
+}
+
+.boton-chico {
+    padding: 4px 10px;
+    font-size: 13px;
+}
+
+/* Tarjetas: ahora son 3 por fila y bajan solas */
+.tarjeta {
+    flex: 1 1 280px;
+    max-width: calc(33.33% - 12px);
+    position: relative;
+}
+
+.tarjeta-foto {
+    position: relative;
+}
+
+.boton-favorito {
+    position: absolute;
+    top: 10px;
+    right: 10px;
+    background-color: white;
+    border: 1px solid #ccc;
+    border-radius: 50%;
+    width: 36px;
+    height: 36px;
+    font-size: 18px;
+    color: #a0aec0;
+    cursor: pointer;
+}
+
+.boton-favorito.marcado {
+    color: #e53e3e;
+    border-color: #e53e3e;
+}
+
+.datos-tarjeta {
+    display: flex;
+    justify-content: space-between;
+    font-size: 13px;
+    margin-bottom: 12px;
+    color: #4a5568;
+}
+
+.precio {
+    color: #2f855a;
+    font-weight: bold;
+}
+
+.aviso-vacio {
+    display: none;
+    text-align: center;
+    padding: 15px;
+    color: #718096;
+    font-style: italic;
+}
+
+/* Formulario con resumen al lado */
+.bloque-reserva {
+    display: flex;
+    gap: 25px;
+    align-items: flex-start;
+    flex-wrap: wrap;
+}
+
+.bloque-reserva .formulario {
+    flex: 2;
+    min-width: 280px;
+}
+
+.resumen {
+    flex: 1;
+    min-width: 240px;
+    background-color: #f0f6fa;
+    border: 1px dashed #3a7ca5;
+    border-radius: 6px;
+    padding: 15px;
+    margin-top: 15px;
+    font-size: 14px;
+}
+
+.resumen h3 {
+    color: #2b5876;
+    margin-bottom: 10px;
+}
+
+.resumen p {
+    margin-bottom: 6px;
+}
+
+.resumen .total-estimado {
+    margin-left: 0;
+    margin-top: 10px;
+    font-size: 16px;
+    border-top: 1px solid #cbd5e0;
+    padding-top: 8px;
+}
+
+/* Errores debajo de cada campo */
+.error-campo {
+    color: #c53030;
+    font-size: 12px;
+    display: block;
+    min-height: 0;
+}
+
+.campo-error {
+    border-color: #e53e3e !important;
+    background-color: #fff5f5;
+}
+
+/* Tabla de historial */
+.fila-vacia td {
+    text-align: center;
+}
+
+/* Panel de estadísticas */
+.titulo-panel {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 10px;
+    border-bottom: 2px solid #e1e8ed;
+    margin-bottom: 15px;
+}
+
+.titulo-panel h2 {
+    border-bottom: none;
+    margin-bottom: 0;
+}
+
+.contenedor-estadisticas {
+    display: flex;
+    gap: 15px;
+    flex-wrap: wrap;
+    margin-bottom: 20px;
+}
+
+.estadistica {
+    flex: 1;
+    min-width: 150px;
+    background-color: #f0f6fa;
+    border: 1px solid #cfe0ec;
+    border-left: 5px solid #3a7ca5;
+    border-radius: 6px;
+    padding: 12px;
+    display: flex;
+    flex-direction: column;
+}
+
+.estadistica .dato {
+    font-size: 26px;
+    font-weight: bold;
+    color: #2b5876;
+}
+
+.estadistica .etiqueta {
+    font-size: 13px;
+    color: #4a5568;
+}
+
+.grafica {
+    margin-top: 10px;
+}
+
+.fila-grafica {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 8px;
+    font-size: 14px;
+}
+
+.fila-grafica .nombre-barra {
+    width: 170px;
+    flex-shrink: 0;
+}
+
+.fila-grafica .fondo-barra {
+    flex: 1;
+    background-color: #e2e8f0;
+    border-radius: 4px;
+    height: 20px;
+}
+
+.fila-grafica .barra {
+    background-color: #3a7ca5;
+    height: 20px;
+    border-radius: 4px;
+    min-width: 2px;
+}
+
+.fila-grafica .numero-barra {
+    width: 30px;
+    text-align: right;
+    font-weight: bold;
+}
+
+.solo-imprimir {
+    display: none;
+}
+
+/* Notificación */
+.notificacion {
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    background-color: #2d3748;
+    color: white;
+    padding: 10px 16px;
+    border-radius: 6px;
+    font-size: 14px;
+    box-shadow: 0 3px 8px rgba(0, 0, 0, 0.3);
+    display: none;
+    z-index: 50;
+    max-width: 300px;
+}
+
+.notificacion.visible {
+    display: block;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+/* Modo oscuro para lo nuevo */
+body.modo-oscuro .resumen,
+body.modo-oscuro .estadistica {
+    background-color: #1e293b;
+    border-color: #4a5568;
+}
+
+body.modo-oscuro .estadistica .dato,
+body.modo-oscuro .resumen h3 {
+    color: #90cdf4;
+}
+
+body.modo-oscuro .estadistica .etiqueta,
+body.modo-oscuro .datos-tarjeta {
+    color: #cbd5e0;
+}
+
+body.modo-oscuro .fila-grafica .fondo-barra {
+    background-color: #1a202c;
+}
+
+body.modo-oscuro .precio {
+    color: #68d391;
+}
+
+/* Ajustes para tableta */
+@media (max-width: 900px) {
+    .tarjeta {
+        max-width: calc(50% - 9px);
+    }
+}
+
+/* Ajustes para celular */
+@media (max-width: 600px) {
+    header {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .boton-menu {
+        display: block;
+        margin-top: 10px;
+    }
+
+    nav {
+        display: none;
+        width: 100%;
+    }
+
+    nav.abierto {
+        display: block;
+    }
+
+    nav ul {
+        flex-direction: column;
+        gap: 6px;
+    }
+
+    .seccion {
+        padding: 15px;
+    }
+
+    .tarjeta {
+        max-width: 100%;
+    }
+
+    .barra-filtros input,
+    .barra-filtros select,
+    .barra-filtros button {
+        width: 100%;
+        flex: 1 1 100%;
+    }
+
+    .fila-grafica .nombre-barra {
+        width: 110px;
+        font-size: 12px;
+    }
+
+    .notificacion {
+        left: 20px;
+        right: 20px;
+        max-width: none;
+    }
+}
+
+/* Hoja para imprimir el reporte: solo sale el panel y el historial */
+@media print {
+    header, footer, #nosotros, #habitaciones, #tarifas, #reservacion,
+    .no-imprimir, .barra-filtros, .notificacion {
+        display: none !important;
+    }
+
+    body {
+        background-color: white;
+        color: black;
+    }
+
+    .seccion {
+        box-shadow: none;
+        border: 1px solid #999;
+    }
+
+    .solo-imprimir {
+        display: block;
+        margin-bottom: 10px;
+    }
+
+    main {
+        display: flex;
+        flex-direction: column;
+    }
+
+    #panel {
+        order: -1;
+    }
+}
